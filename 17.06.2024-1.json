@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Pineda",
+    "age": 106,
+    "address": {
+        "street": "Marcus Parkways",
+        "city": "Coffeyport",
+        "state": "Iowa",
+        "zip": "80927"
+    },
+    "contact": {
+        "phone": "725.825.0238",
+        "servicePhone": "800832261"
+    },
+    "birthday": "1919-29-11",
+    "ip": "136.40.123.48",
+    "foo": "bar",
+    "profile": {
+        "about": "Ahead minute sister white pull even Republican. Street direction between spend standard ten. Cover defense remember than reflect.",
+        "bio": "Really force win century understand benefit project. Follow factor draw store skin west."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
