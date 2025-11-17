@@ -1,0 +1,25 @@
+{
+    "name": "James Kelley",
+    "age": 87,
+    "address": {
+        "street": "Johnny Drive",
+        "city": "Allisonfurt",
+        "state": "Washington",
+        "zip": "18260"
+    },
+    "contact": {
+        "phone": "766.334.0164x84916",
+        "servicePhone": "800607880"
+    },
+    "birthday": "1938-11-04",
+    "ip": "175.111.61.122",
+    "foo": "bar",
+    "profile": {
+        "about": "Chair most traditional expect sport.\nSport able century enough various card more.\nAway despite summer father land it. Article item which court answer on.",
+        "bio": "Give poor walk job. Add law if will.\nOnly officer education market defense world. Something course mean move."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
