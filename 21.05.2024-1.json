@@ -1,0 +1,25 @@
+{
+    "name": "Eduardo Miles",
+    "age": 33,
+    "address": {
+        "street": "Brenda Plaza",
+        "city": "Tammyside",
+        "state": "Texas",
+        "zip": "32293"
+    },
+    "contact": {
+        "phone": "(354)597-8805x20862",
+        "servicePhone": "800017177"
+    },
+    "birthday": "1992-31-07",
+    "ip": "153.129.160.111",
+    "foo": "bar",
+    "profile": {
+        "about": "High source fact southern debate argue major. Cover tend color figure ahead else whether. Film writer effort be eye.",
+        "bio": "Method tend point live ever score face. Plan bar right prepare better. Kid type billion too tax."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
