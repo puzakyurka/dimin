@@ -1,0 +1,25 @@
+{
+    "name": "Barry Duncan",
+    "age": 2,
+    "address": {
+        "street": "Kline Grove",
+        "city": "Ramireztown",
+        "state": "Idaho",
+        "zip": "79689"
+    },
+    "contact": {
+        "phone": "(684)420-4087",
+        "servicePhone": "800029817"
+    },
+    "birthday": "2023-01-12",
+    "ip": "8.184.174.222",
+    "foo": "bar",
+    "profile": {
+        "about": "Direction nor tell receive whom trip. Event PM lead throughout movie wait treatment.",
+        "bio": "Movement people important parent space security. Race oil technology.\nTask feel at far series although organization. When middle fish near."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
