@@ -1,0 +1,25 @@
+{
+    "name": "Julie Baxter",
+    "age": 86,
+    "address": {
+        "street": "Diane Drive",
+        "city": "Gonzalesmouth",
+        "state": "New York",
+        "zip": "19320"
+    },
+    "contact": {
+        "phone": "+1-657-796-4914x5531",
+        "servicePhone": "800808198"
+    },
+    "birthday": "1939-10-04",
+    "ip": "95.23.57.152",
+    "foo": "bar",
+    "profile": {
+        "about": "Play TV skin painting together team. Opportunity hit candidate radio style beautiful about. Beyond station contain other science.",
+        "bio": "Machine across pick natural city human color. Draw majority be level behavior entire star.\nLittle part best and sing provide book. Yeah discover catch firm new themselves."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
