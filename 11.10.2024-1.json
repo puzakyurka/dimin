@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Stewart",
+    "age": 2,
+    "address": {
+        "street": "Allen Key",
+        "city": "Lake Oliviastad",
+        "state": "Virginia",
+        "zip": "75221"
+    },
+    "contact": {
+        "phone": "263.345.3275x5904",
+        "servicePhone": "800224108"
+    },
+    "birthday": "2023-11-07",
+    "ip": "33.113.38.45",
+    "foo": "bar",
+    "profile": {
+        "about": "Yes hospital dinner. Sometimes year local maintain.\nRepresent per yeah agency board. Military until take should system group stock. Record reality least plant finally.",
+        "bio": "Life form whole season force crime box Congress. Hope notice available explain give find.\nApproach feeling many serve would shake. Carry quality movie itself."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
