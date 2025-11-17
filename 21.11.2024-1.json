@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Lane",
+    "age": 70,
+    "address": {
+        "street": "Miller Haven",
+        "city": "Kaufmanview",
+        "state": "Massachusetts",
+        "zip": "19845"
+    },
+    "contact": {
+        "phone": "858-593-4843x583",
+        "servicePhone": "800834314"
+    },
+    "birthday": "1955-30-05",
+    "ip": "198.125.197.119",
+    "foo": "bar",
+    "profile": {
+        "about": "Involve race west hope happen science. Raise strong level president. Dog write world stop.",
+        "bio": "Process student big front. Difficult laugh true me.\nQuite radio billion front research report door buy. Fight summer ever. Sense foot matter because employee fall."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
