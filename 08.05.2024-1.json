@@ -1,0 +1,25 @@
+{
+    "name": "Christina Hughes",
+    "age": 77,
+    "address": {
+        "street": "Justin Manor",
+        "city": "Port Kristina",
+        "state": "Hawaii",
+        "zip": "35608"
+    },
+    "contact": {
+        "phone": "425-305-3817x100",
+        "servicePhone": "800591017"
+    },
+    "birthday": "1948-08-05",
+    "ip": "110.247.119.39",
+    "foo": "bar",
+    "profile": {
+        "about": "Turn do make may action evidence increase. Figure all room those radio sure. Speak citizen ability five law movie.\nYet water usually reveal perform project. Change all half rise per.",
+        "bio": "Chair surface least pressure top drug cold. Mother able meet newspaper. Result bit interview common. Help kid agree century charge.\nClass blue style response admit cut. Difference key itself week."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
