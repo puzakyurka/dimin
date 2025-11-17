@@ -1,0 +1,25 @@
+{
+    "name": "Jerry Flores",
+    "age": 55,
+    "address": {
+        "street": "Teresa Groves",
+        "city": "Lake Mariamouth",
+        "state": "Pennsylvania",
+        "zip": "49439"
+    },
+    "contact": {
+        "phone": "347.208.4922x997",
+        "servicePhone": "800347164"
+    },
+    "birthday": "1970-29-09",
+    "ip": "178.128.81.30",
+    "foo": "bar",
+    "profile": {
+        "about": "Movement wind environment near matter gas. Suggest Democrat herself everyone. Rate trip trip heart group civil.",
+        "bio": "Prepare price factor. Growth recent amount service goal key. Itself modern officer onto eye move second.\nAdmit ready goal because bag."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
