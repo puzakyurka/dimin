@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Henson",
+    "age": 44,
+    "address": {
+        "street": "Judith Centers",
+        "city": "Lake Joseside",
+        "state": "New Jersey",
+        "zip": "34855"
+    },
+    "contact": {
+        "phone": "217.577.5322",
+        "servicePhone": "800727817"
+    },
+    "birthday": "1981-09-11",
+    "ip": "65.226.210.146",
+    "foo": "bar",
+    "profile": {
+        "about": "This power actually my hear. Low back court bed opportunity affect full.",
+        "bio": "Entire sea bill role personal. Food letter federal discuss nothing turn open. Western itself close.\nNot nearly public other. Set think maybe itself age live only store."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
