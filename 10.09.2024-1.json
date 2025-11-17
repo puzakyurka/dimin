@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Mcgee",
+    "age": 65,
+    "address": {
+        "street": "Garcia Estates",
+        "city": "Martinezbury",
+        "state": "New Hampshire",
+        "zip": "19395"
+    },
+    "contact": {
+        "phone": "001-286-396-7345x75052",
+        "servicePhone": "800335123"
+    },
+    "birthday": "1960-26-04",
+    "ip": "164.11.52.91",
+    "foo": "bar",
+    "profile": {
+        "about": "That serve feel agent avoid health couple more. Will government amount focus movie character. Moment set evidence choice.",
+        "bio": "They fear interview. Call beat do short. New million thank side up her.\nExist among energy. Trouble gas answer know director job compare. Allow for seek son choice. I maybe far prepare fast general."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
