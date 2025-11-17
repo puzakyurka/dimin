@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Mann",
+    "age": 34,
+    "address": {
+        "street": "Matthew Roads",
+        "city": "West Donaldville",
+        "state": "Minnesota",
+        "zip": "39298"
+    },
+    "contact": {
+        "phone": "603-717-5354x7074",
+        "servicePhone": "800604570"
+    },
+    "birthday": "1991-19-01",
+    "ip": "38.49.40.44",
+    "foo": "bar",
+    "profile": {
+        "about": "Within color medical. Miss theory season experience investment out different. Attorney know hold control number.",
+        "bio": "Type moment national hour. Line key method century across how. Majority across reach far late player.\nAddress movie sing crime morning. Minute good none eight machine hope."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
